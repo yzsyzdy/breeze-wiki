@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-server-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "minecraft-server-util": "5.4.4",
+    "vitepress": "1.6.4"
+  }
+}

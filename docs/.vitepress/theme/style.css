@@ -1,0 +1,74 @@
+:root {
+  --vp-c-brand-1: #216348;
+  --vp-c-brand-2: #287754;
+  --vp-c-brand-3: #36865c;
+  --vp-c-brand-soft: rgba(70, 161, 109, 0.16);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(105deg, #205e49, #367833);
+  --vp-button-brand-text: #153f2d;
+  --vp-button-brand-hover-text: var(--vp-button-brand-text);
+  --vp-button-brand-active-text: var(--vp-button-brand-text);
+
+  --breeze-button-gradient: linear-gradient(110deg, #a8e9ca, #d7f3ad);
+  --breeze-button-hover-gradient: linear-gradient(110deg, #92e0bb, #caec95);
+  --breeze-page-wash: rgba(248, 252, 246, 0.92);
+  --breeze-home-wash: linear-gradient(90deg, rgba(247, 252, 243, 0.94), rgba(247, 252, 243, 0.66) 44%, rgba(247, 252, 243, 0.12) 100%);
+  --breeze-home-wash-mobile: rgba(247, 252, 243, 0.79);
+  --breeze-card-surface: rgba(255, 255, 255, 0.88);
+}
+
+.dark {
+  --vp-c-brand-1: #a1e6ba;
+  --vp-c-brand-2: #bbeecb;
+  --vp-c-brand-3: #7fd19e;
+  --vp-c-brand-soft: rgba(127, 209, 158, 0.16);
+
+  --vp-home-hero-name-background: linear-gradient(105deg, #9be6c4, #d6f2a7);
+  --breeze-page-wash: rgba(23, 28, 26, 0.94);
+  --breeze-home-wash: linear-gradient(90deg, rgba(20, 28, 24, 0.99), rgba(20, 28, 24, 0.88) 44%, rgba(20, 28, 24, 0.48) 100%);
+  --breeze-home-wash-mobile: rgba(20, 28, 24, 0.89);
+  --breeze-card-surface: rgba(25, 32, 29, 0.94);
+}
+
+.Layout {
+  isolation: isolate;
+}
+
+.Layout::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(var(--breeze-page-wash), var(--breeze-page-wash)),
+    url('./assets/breeze-background.webp') center / cover no-repeat;
+  pointer-events: none;
+  content: '';
+}
+
+.Layout:has(.VPHome)::before {
+  background-image: var(--breeze-home-wash), url('./assets/breeze-background.webp');
+}
+
+.VPHome .server-card {
+  background-color: var(--breeze-card-surface);
+}
+
+@media (max-width: 767px) {
+  .Layout::before {
+    background-position: 42% center;
+  }
+
+  .Layout:has(.VPHome)::before {
+    background-image: linear-gradient(var(--breeze-home-wash-mobile), var(--breeze-home-wash-mobile)),
+      url('./assets/breeze-background.webp');
+  }
+}
+
+.VPHome .VPButton.brand {
+  background: var(--breeze-button-gradient);
+}
+
+.VPHome .VPButton.brand:hover,
+.VPHome .VPButton.brand:active {
+  background: var(--breeze-button-hover-gradient);
+}
