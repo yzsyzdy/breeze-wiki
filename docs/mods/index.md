@@ -1,6 +1,6 @@
 # 服务器模组
 
-这里收录 Breeze 服务端使用的 25 个 Fabric 模组。选中模组名称，可以查看用途、相关玩法和对应的 JAR 文件。
+这里收录 Breeze 服务端使用的 27 个 Fabric 模组。选中模组名称，可以查看用途、相关玩法和对应的 JAR 文件。
 
 这份清单记录的是服务端部署文件。常规进服步骤见[进服指南](/guide/getting-started)，需要客户端配合的功能会在对应页面说明。
 
@@ -20,6 +20,8 @@
 
 | 模组 | 用途 |
 | --- | --- |
+| [BreezeGreet](./breezegreet) | 进服欢迎与定时广播 |
+| [Initial Spawn](./initial-spawn) | 统一进服落点与返回下线位置 |
 | [EasyAuth](./easyauth) | 进服注册与登录 |
 | [Essential Commands](./essential-commands) | 传送、家和公共地点指令 |
 | [GrimAC](./grimac) | 服务端反作弊 |

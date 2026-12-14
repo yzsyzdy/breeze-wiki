@@ -51,6 +51,8 @@ export default defineConfig({
           text: '管理与保护',
           collapsed: false,
           items: [
+            { text: 'BreezeGreet', link: '/mods/breezegreet' },
+            { text: 'Initial Spawn', link: '/mods/initial-spawn' },
             { text: 'EasyAuth', link: '/mods/easyauth' },
             { text: 'Essential Commands', link: '/mods/essential-commands' },
             { text: 'GrimAC', link: '/mods/grimac' },
